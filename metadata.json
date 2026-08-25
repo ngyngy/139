@@ -1,0 +1,6 @@
+{
+  "name": "移动云盘资源分享站",
+  "description": "移动云盘（139.wangpan8.com）精选海量有声小说、热门动画、精品图书及学习工具资源分享站",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
